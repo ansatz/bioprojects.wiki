@@ -1,6 +1,8 @@
 Notes:
 
-1. meta-analysis
+1. female-mice meta-analysis
+
+meta-analysis
 metafor
 Waldron
 
@@ -8,11 +10,15 @@ papers-select -> probe-platform -> metaphor -> forest-plot
 
 spatial-reconstruct:
 
-female-mice meta-analysis
+2. cistrome
+
+
+
+3. Spatial
 
 scRNASeq 
 spatial reconstruction
-![Mclachlan](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE172629)
+
 
 
 
@@ -24,3 +30,6 @@ Data Output | Gene expression profile for each individual cell with its location
 
 
 ***
+Papers:
+[charting meta-analysis](https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-020-0911-9)
+![Mclachlan/Mark spatial PTEN liver](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE172629)
