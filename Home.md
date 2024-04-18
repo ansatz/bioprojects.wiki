@@ -4,11 +4,16 @@ Notes:
 metafor
 Waldron
 
+papers-select -> probe-platform -> metaphor -> forest-plot
+
+spatial-reconstruct:
+
 female-mice meta-analysis
 
 scRNASeq 
 spatial reconstruction
-Mclachlan
+![Mclachlan](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE172629)
+
 
 
 | Feature | sc spatial | spatial |
